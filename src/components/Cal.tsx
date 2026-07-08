@@ -24,7 +24,7 @@ export default function Cal() {
      dark:bg-gray-900"
     >
       <form
-        className="flex flex-col gap-6 items-center p-6 h-auto w-80 border-2 border-gray-300 rounded-lg shadow-lg bg-[url('/img/claro.jpg')] bg-cover bg-center dark:bg-[url('/img/dark.jpg')]"
+        className="flex flex-col gap-6 items-center p-6 h-auto w-80 border-2 border-gray-300 rounded-lg shadow-lg bg-[url('/img/claro.jpg')] bg-cover bg-top dark:bg-[url('/img/dark.jpg')] dark:bg-center"
         onSubmit={(e) => e.preventDefault()}
       >
         {/* Primeiro campo */}
