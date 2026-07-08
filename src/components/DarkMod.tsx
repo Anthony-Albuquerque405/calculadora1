@@ -16,7 +16,7 @@ export default function DarkMod() {
     }
   };
   return (
-    <div className="fixed top-5 right-5 z-40">
+    <div className="fixed bottom-4 right-5 z-40">
       <span className="absolute inset-0 inline-flex bg-blue-300 animate-ping rounded-full opacity-30 dark:bg-amber-300" />
       <button
         className="relative z-10 px-3 py-2  text-white rounded-full hover:bg-gray-200 dark:hover:bg-gray-700"

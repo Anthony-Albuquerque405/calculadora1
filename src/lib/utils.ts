@@ -31,3 +31,10 @@ export function Porcentagem(a: number, b: number): number | string {
   }
   return ((b / a) * 100).toFixed(2) + "%";
 }
+
+export function RaizQuadrada(a: number): number | string {
+  if (a < 0) {
+    return "Raiz quadrada de número negativo não é possível";
+  }
+  return Math.sqrt(a);
+}
